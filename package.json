@@ -1,0 +1,17 @@
+{
+  "name": "opencarouselmaker",
+  "version": "1.0.0",
+  "description": "OpenCarouselMaker: Turn a topic and points into a ready 4:5 carousel slide deck (HTML export). In simple words: type your points and get designed carousel slides you can screenshot or print. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "carousel maker",
+    "instagram carousel generator",
+    "slide maker"
+  ]
+}
